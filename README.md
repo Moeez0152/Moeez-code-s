@@ -55,14 +55,15 @@ int main()
 	S = new circle(5);
 	S->getarea();
 	S->showarea();
+	delete S;
 	S = new rectangle(2, 3);
 	S->getarea();
 	S->showarea();
+	delete S;
 
 
 
 }
-
 TASK2
 #include<iostream>
 using namespace std;
